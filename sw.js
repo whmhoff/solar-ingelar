@@ -1,4 +1,4 @@
-const CACHE = 'solar-202611290833';
+const CACHE = 'solar-202611300833';
 self.addEventListener('install', e => { self.skipWaiting(); });
 self.addEventListener('activate', e => {
   e.waitUntil(
